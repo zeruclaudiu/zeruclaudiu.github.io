@@ -451,3 +451,52 @@ header {
     color: #06100b;
     box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
 }
+/* AJUSTES PARA MÓVILES */
+@media (max-width: 600px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inicio {
+        padding: 180px 7% 80px;
+    }
+
+    .inicio h1 {
+        font-size: 48px;
+    }
+
+    .sobre-mi,
+    .tecnologias,
+    .proyectos,
+    .contacto {
+        padding: 80px 7%;
+    }
+
+    .sobre-mi h2,
+    .tecnologias h2,
+    .proyectos h2,
+    .contacto h2 {
+        font-size: 32px;
+    }
+
+    .tecnologias-lista,
+    .proyectos-lista {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
