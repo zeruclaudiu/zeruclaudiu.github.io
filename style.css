@@ -204,3 +204,31 @@ header {
         font-size: 20px;
     }
 }
+/* SOBRE MÍ */
+.sobre-mi {
+    min-height: 65vh;
+    display: flex;
+    align-items: center;
+    padding: 100px 12%;
+    background: #0c110e;
+}
+
+.sobre-mi-contenido {
+    max-width: 800px;
+}
+
+.sobre-mi h2 {
+    font-size: 45px;
+    margin-bottom: 30px;
+}
+
+.sobre-mi h2 span {
+    color: var(--verde);
+}
+
+.sobre-mi-contenido p:not(.saludo) {
+    color: var(--gris);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
