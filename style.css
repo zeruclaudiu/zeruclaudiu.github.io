@@ -432,3 +432,22 @@ header {
 .footer-enlaces a:hover {
     color: var(--verde);
 }
+/* BOTÓN DE PROYECTOS */
+.btn-proyecto {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 18px;
+    border: 1px solid var(--verde);
+    border-radius: 5px;
+    color: var(--verde);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-proyecto:hover {
+    background: var(--verde);
+    color: #06100b;
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+}
