@@ -58,3 +58,76 @@ header {
 .nav-links a:hover {
     color: var(--verde);
 }
+/* PORTADA PRINCIPAL */
+
+.inicio {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.inicio-texto {
+    max-width: 700px;
+}
+
+.saludo {
+    color: var(--verde);
+    font-size: 16px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.inicio h1 {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.inicio h1 span {
+    color: var(--verde);
+}
+
+.inicio h2 {
+    color: #cccccc;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.descripcion {
+    color: #999999;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.botones {
+    display: flex;
+    gap: 20px;
+}
+
+.btn, .btn-secundario {
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn {
+    background-color: var(--verde);
+    color: #000000;
+}
+
+.btn:hover {
+    background-color: #00cc70;
+}
+
+.btn-secundario {
+    border: 1px solid var(--verde);
+    color: var(--verde);
+}
+
+.btn-secundario:hover {
+    background-color: var(--verde);
+    color: #000000;
+}
