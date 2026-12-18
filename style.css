@@ -293,3 +293,70 @@ header {
     color: white;
     font-weight: bold;
 }
+/* PROYECTOS */
+.proyectos {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 100px 12%;
+    background: #0c110e;
+}
+
+.proyectos-contenido {
+    width: 100%;
+}
+
+.proyectos h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.proyectos h2 span {
+    color: var(--verde);
+}
+
+.proyectos-descripcion {
+    color: var(--gris);
+    font-size: 16px;
+    margin-bottom: 45px;
+    line-height: 1.8;
+}
+
+.proyectos-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.proyecto {
+    background: var(--panel);
+    border: 1px solid #26372e;
+    border-radius: 10px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.proyecto:hover {
+    border-color: var(--verde);
+    transform: translateY(-7px);
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.12);
+}
+
+.proyecto h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.proyecto p {
+    color: var(--gris);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.proyecto span {
+    color: var(--verde);
+    font-size: 13px;
+    font-weight: bold;
+}
