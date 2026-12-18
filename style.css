@@ -1,28 +1,34 @@
+
 /* CONFIGURACIÓN GENERAL */
+:root {
+    --verde: #00ff88;
+    --fondo: #080b0a;
+    --panel: #101613;
+    --texto: #ffffff;
+    --gris: #a0aaa4;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
-    background-color: #0a0a0a;
-    color: #ffffff;
+    background: var(--fondo);
+    color: var(--texto);
     font-family: Arial, sans-serif;
+    overflow-x: hidden;
 }
 
-/* COLORES */
-:root {
-    --verde: #00ff88;
-    --fondo: #0a0a0a;
-    --gris: #161616;
-}
-/* BARRA DE NAVEGACIÓN */
-
+/* NAVEGACIÓN */
 header {
     width: 100%;
     padding: 25px 8%;
-    background-color: #0a0a0a;
+    position: absolute;
+    top: 0;
+    z-index: 10;
 }
 
 .navbar {
@@ -36,6 +42,7 @@ header {
     font-size: 25px;
     font-weight: bold;
     text-decoration: none;
+    letter-spacing: 2px;
 }
 
 .logo span {
@@ -45,42 +52,70 @@ header {
 .nav-links {
     display: flex;
     list-style: none;
-    gap: 30px;
+    gap: 35px;
 }
 
 .nav-links a {
-    color: #cccccc;
+    color: #b7c0ba;
     text-decoration: none;
-    font-size: 15px;
+    font-size: 14px;
     transition: 0.3s;
 }
 
 .nav-links a:hover {
     color: var(--verde);
 }
-/* PORTADA PRINCIPAL */
 
+/* PORTADA */
 .inicio {
-    min-height: 85vh;
+    min-height: 100vh;
     display: flex;
     align-items: center;
-    padding: 0 8%;
+    padding: 130px 12% 80px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            ellipse at 85% 50%,
+            rgba(0, 255, 136, 0.13),
+            transparent 40%
+        ),
+        linear-gradient(120deg, #080b0a, #101713);
+}
+
+/* LUZ VERDE */
+.inicio::after {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    right: 8%;
+    top: 25%;
+    border-radius: 50%;
+    background: rgba(0, 255, 136, 0.08);
+    filter: blur(100px);
+    pointer-events: none;
 }
 
 .inicio-texto {
-    max-width: 700px;
+    max-width: 720px;
+    position: relative;
+    z-index: 1;
 }
 
 .saludo {
     color: var(--verde);
-    font-size: 16px;
-    letter-spacing: 4px;
-    margin-bottom: 15px;
+    font-size: 14px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-bottom: 25px;
 }
 
 .inicio h1 {
-    font-size: 65px;
-    margin-bottom: 15px;
+    font-size: clamp(55px, 8vw, 90px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+    letter-spacing: -3px;
 }
 
 .inicio h1 span {
@@ -88,46 +123,84 @@ header {
 }
 
 .inicio h2 {
-    color: #cccccc;
+    color: #d0d8d2;
     font-size: 25px;
+    font-weight: normal;
     margin-bottom: 25px;
 }
 
 .descripcion {
-    color: #999999;
-    font-size: 17px;
-    line-height: 1.8;
+    color: var(--gris);
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 600px;
     margin-bottom: 35px;
 }
 
+/* BOTONES */
 .botones {
     display: flex;
-    gap: 20px;
+    gap: 18px;
+    flex-wrap: wrap;
 }
 
-.btn, .btn-secundario {
-    padding: 13px 25px;
+.btn,
+.btn-secundario {
+    padding: 15px 28px;
     text-decoration: none;
-    border-radius: 5px;
+    border-radius: 6px;
+    font-size: 14px;
     font-weight: bold;
     transition: 0.3s;
 }
 
 .btn {
-    background-color: var(--verde);
-    color: #000000;
+    background: var(--verde);
+    color: #06100b;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
 }
 
 .btn:hover {
-    background-color: #00cc70;
+    background: white;
+    transform: translateY(-3px);
 }
 
 .btn-secundario {
-    border: 1px solid var(--verde);
-    color: var(--verde);
+    border: 1px solid #34463b;
+    color: white;
 }
 
 .btn-secundario:hover {
-    background-color: var(--verde);
-    color: #000000;
+    border-color: var(--verde);
+    color: var(--verde);
+    transform: translateY(-3px);
+}
+
+/* ADAPTACIÓN A MÓVILES */
+@media (max-width: 768px) {
+    header {
+        padding: 22px 6%;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .inicio {
+        padding: 140px 7% 80px;
+    }
+
+    .inicio h1 {
+        font-size: 55px;
+    }
+
+    .inicio h2 {
+        font-size: 20px;
+    }
 }
