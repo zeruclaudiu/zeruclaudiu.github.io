@@ -400,3 +400,35 @@ header {
     margin-top: 25px;
     font-size: 14px;
 }
+/* PIE DE PÁGINA */
+.footer {
+    background: #050806;
+    border-top: 1px solid #26372e;
+    padding: 30px 12%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer p {
+    color: var(--gris);
+    font-size: 13px;
+}
+
+.footer-enlaces {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-enlaces a {
+    color: var(--gris);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-enlaces a:hover {
+    color: var(--verde);
+}
